@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱你dd影视站_免费高清在线影视大全_爱你dd影视站手机版</title>
+<meta name="description" content="爱你dd影视站提供免费高清在线影视资源，涵盖热门电影、电视剧、综艺与动漫，支持手机版与电脑端多线路播放，更新及时、分类清晰，带来顺畅的观影体验。">
+<meta name="keywords" content="爱你dd影视站,免费高清在线影视大全,爱你dd影视站手机版">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="爱你dd影视站_免费高清在线影视大全_爱你dd影视站手机版">
+<meta property="og:description" content="爱你dd影视站聚合热门影视内容，高清流畅、更新及时，手机与电脑端都能轻松观看。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e2433f;
+  --brand-deep:#b3272a;
+  --brand-soft:#ffe6e4;
+  --ink:#22242f;
+  --ink-2:#555a6d;
+  --line:#e3e5ec;
+  --bg:#f5f6fa;
+  --card:#ffffff;
+  --accent:#2a9d8f;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(34,36,47,.08);
+  --shadow-hover:0 14px 38px rgba(226,67,63,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ===== Header ===== */
+header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;font-size:1rem;
+  box-shadow:0 6px 16px rgba(226,67,63,.35);
+}
+.logo span{color:var(--brand)}
+nav ul{display:flex;align-items:center;gap:.35rem;list-style:none}
+nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+nav a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.burger{
+  display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);
+  align-content:center;justify-items:center;gap:4px;padding:9px;background:#fff;
+}
+.burger i{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+@media(max-width:900px){
+  .burger{display:grid}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+    box-shadow:0 18px 30px rgba(34,36,47,.1);
+  }
+  nav.open{max-height:460px}
+  nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 5vw 1rem}
+  nav a{padding:.8rem 1rem;border-radius:10px}
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(20,22,32,.92) 0%,rgba(120,26,28,.86) 55%,rgba(226,67,63,.72) 100%),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:5rem 0 4.6rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:2px;
+  padding:.35rem .9rem;border-radius:999px;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.28);margin-bottom:1.1rem;
+}
+.eyebrow b{color:#ffd6d4}
+h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;letter-spacing:.5px;margin-bottom:1rem}
+h1 em{font-style:normal;color:#ff9b97}
+.hero p{font-size:1.02rem;color:#f0e6e6;max-width:46ch;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(226,67,63,.42)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(226,67,63,.5)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-3px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:22px;
+  padding:1.5rem;backdrop-filter:blur(8px);
+}
+.hero-card h2{font-size:1.05rem;margin-bottom:1rem;color:#ffd6d4}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.stat{background:rgba(0,0,0,.2);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.stat span{font-size:.8rem;color:#e9dada}
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 3rem;gap:1.8rem}
+}
+
+/* ===== Section base ===== */
+section{padding:4.4rem 0}
+.sec-head{margin-bottom:2.2rem}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand-deep);
+  background:var(--brand-soft);padding:.25rem .8rem;border-radius:999px;margin-bottom:.7rem;font-weight:700;
+}
+h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.35;letter-spacing:.5px}
+h2 small{display:block;font-size:.92rem;font-weight:400;color:var(--ink-2);margin-top:.55rem;letter-spacing:0}
+h3{font-size:1.08rem;margin-bottom:.5rem}
+.lead{color:var(--ink-2);font-size:.98rem;max-width:70ch}
+
+/* ===== Filter ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.65rem;margin-bottom:1.8rem}
+.chip{
+  padding:.5rem 1.05rem;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:.88rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(226,67,63,.3)}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.62rem 2.6rem .62rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(226,67,63,.15);outline:none}
+.search-box .ico{position:absolute;right:.9rem;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:.9rem}
+.hint{font-size:.85rem;color:var(--ink-2);margin-bottom:1.2rem;min-height:1.4em}
+
+/* ===== Poster grid ===== */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#f3c9c7}
+.card.hidden{display:none}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eceef4}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.07)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,22,32,.78);color:#fff;
+  font-size:.72rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:1px;
+}
+.rate{
+  position:absolute;right:.7rem;top:.7rem;background:var(--brand);color:#fff;font-size:.75rem;
+  font-weight:700;padding:.18rem .55rem;border-radius:8px;
+}
+.card-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body p{font-size:.83rem;color:var(--ink-2);flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.2rem}
+.card-tags span{font-size:.72rem;color:var(--brand-deep);background:var(--brand-soft);padding:.12rem .5rem;border-radius:6px}
+.card-actions{display:flex;gap:.5rem;margin-top:.75rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;color:var(--ink-2);
+  padding:.3rem .6rem;border-radius:8px;transition:.2s;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.act.liked{color:var(--brand);font-weight:700}
+.act.saved{color:var(--accent);font-weight:700}
+
+/* ===== Feature ===== */
+.feature{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.4rem}
+.feat{
+  padding:1.6rem;border-radius:var(--radius);background:var(--bg);border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;
+}
+.feat:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feat .no{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;margin-bottom:.9rem;
+}
+.feat p{font-size:.9rem;color:var(--ink-2)}
+
+/* ===== Guide (article) ===== */
+.guide-inner{display:grid;grid-template-columns:1.3fr .7fr;gap:2.2rem;align-items:start}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2rem;
+}
+.article h3{margin-top:1.4rem;color:var(--brand-deep)}
+.article h3:first-child{margin-top:0}
+.article p{margin-bottom:.9rem;font-size:.94rem;color:var(--ink-2)}
+.article ul{margin:0 0 1rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.article li{margin-bottom:.35rem}
+.aside-card{
+  background:linear-gradient(150deg,#fff,#fff6f5);border:1px solid #f6d3d1;border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.aside-card h3{color:var(--brand-deep)}
+.aside-card ol{margin:0 0 0 1.1rem;font-size:.88rem;color:var(--ink-2)}
+.aside-card li{margin-bottom:.55rem}
+@media(max-width:900px){.guide-inner{grid-template-columns:1fr}}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.8rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#f3c9c7;box-shadow:var(--shadow)}
+summary{
+  font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-size:.95rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;color:var(--brand);transition:.25s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:.7rem;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== Contact ===== */
+.contact{background:linear-gradient(140deg,#22242f,#3a1d20);color:#fff}
+.contact .sec-head h2{color:#fff}
+.contact .sec-head .tag{background:rgba(255,255,255,.14);color:#ffbdb9}
+.contact .lead{color:#d9d4d6}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin-top:1rem}
+.cc{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:1.4rem}
+.cc h3{font-size:1rem;color:#ffbdb9;margin-bottom:.4rem}
+.cc p{font-size:.88rem;color:#d9d4d6}
+
+/* ===== Footer ===== */
+footer{background:#1a1c25;color:#b9bccb;padding:3rem 0 1.6rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.foot-grid ul{list-style:none;display:grid;gap:.45rem}
+.foot-grid a:hover{color:var(--brand)}
+.footer-logo{font-weight:800;font-size:1.15rem;color:#fff;margin-bottom:.6rem}
+.footer-logo span{color:var(--brand)}
+.copyright{border-top:1px solid rgba(255,255,255,.1);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem}
+@media(max-width:768px){.foot-grid{grid-template-columns:1fr}}
+
+/* ===== Floating ===== */
+.to-top{
+  position:fixed;right:3vw;bottom:5vh;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(226,67,63,.4);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+.toast{
+  position:fixed;left:50%;bottom:8vh;transform:translate(-50%,20px);background:#22242f;color:#fff;
+  padding:.7rem 1.4rem;border-radius:999px;font-size:.85rem;opacity:0;pointer-events:none;
+  transition:.3s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:768px){
+  section{padding:3rem 0}
+  .article{padding:1.4rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem}
+}
+@media(max-width:480px){
+  html{font-size:15px}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .grid{grid-template-columns:1fr 1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="爱你dd影视站首页">
+      <span class="logo-mark">爱</span>爱你<span>dd</span>影视站
+    </a>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">影视片库</a></li>
+        <li><a href="#feature">站内特色</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">收录 <b id="countTotal">0</b> 部精选影视 · 每日更新</span>
+        <h1 id="heroTitle">爱你dd影视站，把好片装进<em>每一次打开</em></h1>
+        <p>爱你dd影视站专注高清影视资源整理与在线播放体验，覆盖电影、剧集、综艺、动漫与纪录片。清晰的分类、干净的界面、稳定的线路，让手机版与电脑端都能顺畅看完一整集。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入影视片库</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="站内数据概览">
+        <h2>实时片库概览</h2>
+        <div class="hero-stats">
+          <div class="stat"><b id="statMovie">0</b><span>精选电影</span></div>
+          <div class="stat"><b id="statSeries">0</b><span>热门剧集</span></div>
+          <div class="stat"><b id="statVariety">0</b><span>综艺动漫</span></div>
+          <div class="stat"><b>4K</b><span>高清画质线路</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">影视片库</span>
+        <h2 id="libraryTitle">爱你dd影视站精选片库<small>按类型筛选，或用关键词快速检索，找到今天想看的那一部</small></h2>
+      </div>
+
+      <div class="filters" role="group" aria-label="影视分类筛选">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索片名、类型或关键词…" aria-label="搜索影视资源">
+          <span class="ico" aria-hidden="true">🔍</span>
+        </div>
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="电影">电影</button>
+        <button class="chip" data-cat="剧集">剧集</button>
+        <button class="chip" data-cat="综艺">综艺</button>
+        <button class="chip" data-cat="动漫">动漫</button>
+        <button class="chip" data-cat="纪录片">纪录片</button>
+      </div>
+      <p class="hint" id="hint" role="status" aria-live="polite">当前展示全部影视资源，点击任意卡片下方按钮可点赞或收藏。</p>
+
+      <div class="grid" id="cardGrid"></div>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+  <section id="feature" class="feature" aria-labelledby="featureTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">站内特色</span>
+        <h2 id="featureTitle">为什么选择爱你dd影视站<small>从资源整理到播放体验，每一个环节都为观影而设计</small></h2>
+        <p class="lead">爱你dd影视站坚持“能看、好找、看得舒服”的原则，把分散的影视内容重新归类，让用户在最短时间内完成从浏览到播放的全过程。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feat">
+          <div class="no">01</div>
+          <h3>高清画质与多线路</h3>
+          <p>爱你dd影视站为热门影片提供多条播放线路与清晰度选择，网络波动时可以切换线路继续观看，尽量避免卡顿与中断。</p>
+        </article>
+        <article class="feat">
+          <div class="no">02</div>
+          <h3>更新及时、分类清晰</h3>
+          <p>首页与片库按时段与类型分层展示，新上线内容第一时间进入推荐位，热门剧集按更新进度集中归类，查找更省力。</p>
+        </article>
+        <article class="feat">
+          <div class="no">03</div>
+          <h3>移动端优先的界面</h3>
+          <p>页面采用流式布局与响应式网格，手机竖屏浏览时卡片自动堆叠，横屏与平板、电脑端自动扩展，交互按钮保持在拇指可达区域。</p>
+        </article>
+        <article class="feat">
+          <div class="no">04</div>
+          <h3>轻量、无干扰的浏览</h3>
+          <p>依赖精简，图片按需加载，滚动与筛选过程保持顺滑；界面保留足够留白，让注意力回到内容本身。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">观影指南</span>
+        <h2 id="guideTitle">爱你dd影视站使用说明<small>从检索到播放，一篇读懂站内所有玩法</small></h2>
+      </div>
+      <div class="guide-inner">
+        <article class="article">
+          <h3>一、如何快速找到想看的影片</h3>
+          <p>进入爱你dd影视站首页后，可以先在片库区域的搜索框中输入片名、演员名或类型关键词，页面会即时过滤出匹配结果。如果还没有明确目标，也可以直接点击电影、剧集、综艺、动漫、纪录片等分类按钮，浏览对应栏目下的推荐内容。分类按钮与搜索框可以组合使用，缩小范围后再挑选会更快。</p>
+          <p>对于正在追更的剧集，建议关注卡片的更新标记与评分信息。评分较高的内容通常在剧情完整度与制作水准上更稳定，适合作为不确定时段的默认选择。</p>
+
+          <h3>二、手机版的观看方式</h3>
+          <p>爱你dd影视站手机版针对小屏做了布局优化，导航菜单可折叠，片库卡片以双列形式呈现，点击即可进入详情区域。页面内所有按钮都保留了足够大的点击范围，避免误触。在移动网络下，建议优先选择标清或高清线路，等加载稳定后再切换到更高清晰度。</p>
+          <p>如果在播放过程中遇到画面与声音不同步，多数情况来自网络缓冲，可尝试暂停数秒或直接刷新页面，爱你dd影视站的多线路机制会记住你上次选择的播放节点。</p>
+
+          <h3>三、线路选择与清晰度建议</h3>
+          <p>同一个影视资源往往会提供多条线路，它们的区别主要在服务器位置与转码方式。家庭宽带环境建议选择高清或超清线路；移动数据环境建议选择标清线路以节省流量。若遇某条线路加载缓慢，不必等待，直接切换到下一条通常即可恢复流畅播放。</p>
+          <ul>
+            <li>电脑端浏览器：优先选择高清线路，配合全屏播放获得更佳观感。</li>
+            <li>手机端浏览器：建议使用竖屏浏览片库、横屏观看影片。</li>
+            <li>平板设备：布局自动扩展为三列卡片，操作与浏览兼顾。</li>
+          </ul>
+
+          <h3>四、积分、点赞与收藏</h3>
+          <p>爱你dd影视站为每个影视条目提供了点赞与收藏入口。点赞会即时更新数字并保存在本地，方便下次回访时看到自己的偏好；收藏会改变按钮状态，用于标记“想看的片子”，后续可在个人列表中集中查看。这些操作无需注册即可完成，浏览记录不会上传到服务器。</p>
+          <p>站内还提供分享与复制链接功能，复制成功后会在页面底部给出提示，便于把喜欢的影片推荐给朋友，或保存到自己的备忘清单中。</p>
+
+          <h3>五、内容合规与反馈渠道</h3>
+          <p>爱你dd影视站只做影视信息的整理与索引呈现，鼓励用户在观看后支持正版渠道。若发现条目信息有误、链接失效或分类不合理，可通过页面底部的联系方式反馈，我们会在核对后尽快修正，让片库保持准确与整洁。</p>
+        </article>
+
+        <aside class="aside-card" aria-labelledby="asideTitle">
+          <h3 id="asideTitle">新用户三步上手</h3>
+          <ol>
+            <li>在搜索框输入片名，或点击分类按钮浏览片库。</li>
+            <li>点击卡片查看影片信息，选择适合当前网络的线路。</li>
+            <li>点赞、收藏或复制链接，把想看的内容留存下来。</li>
+          </ol>
+          <p style="font-size:.85rem;color:#555a6d;margin-top:1rem">小提示：爱你dd影视站的筛选为前端即时响应，输入第二个字时结果就已经开始变化，不必等待页面跳转。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于爱你dd影视站的问答<small>点击问题即可展开答案，未覆盖到的问题欢迎来信</small></h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>爱你dd影视站需要注册才能观看吗？</summary>
+          <p>不需要。站内的检索、分类浏览、点赞、收藏与分享都可以直接使用，无需登录。所有交互状态保存在本地浏览器中，清理缓存后会恢复初始状态。</p>
+        </details>
+        <details>
+          <summary>手机版播放卡顿怎么办？</summary>
+          <p>优先切换到标清或高清线路，确认网络环境后刷新页面。若使用移动数据，建议关闭后台其他应用；若使用无线网络，可将路由器重启后再试一次。爱你dd影视站的多线路机制通常会有一条线路保持稳定。</p>
+        </details>
+        <details>
+          <summary>片库里的评分和更新标记代表什么？</summary>
+          <p>评分反映站内编辑与用户对该片目的综合推荐度，数值越高通常代表剧情完整度与制作水准备受认可；更新标记用于提示剧集或综艺是否仍在连载中，方便追更用户判断。</p>
+        </details>
+        <details>
+          <summary>我提交的影片建议多久会被处理？</summary>
+          <p>收到反馈后，我们会在三个工作日内完成初步核对，确认信息准确后更新片库，并通过您留下的邮箱告知处理结果。若建议涉及版权合规问题，我们会直接说明原因并给出替代方案。</p>
+        </details>
+        <details>
+          <summary>能否把爱你dd影视站添加为手机桌面快捷方式？</summary>
+          <p>可以。在手机浏览器菜单中选择“添加到主屏幕”，即可在桌面生成快捷入口。打开后即为移动端适配布局，减少重复输入网址的步骤。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">联系与投稿</span>
+        <h2 id="contactTitle">与爱你dd影视站保持联系<small>影视信息反馈、内容建议与合作事宜，都可以通过以下方式沟通</small></h2>
+        <p class="lead">我们希望片库持续保持准确与新鲜，也欢迎影迷分享自己的影视清单。任何关于条目信息、播放线路与分类归类的意见，都会成为下一次更新的依据。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="cc">
+          <h3>信息反馈</h3>
+          <p>发现片名错误、分类不准或链接失效，请写明条目名称与具体问题，便于我们快速定位。</p>
+        </div>
+        <div class="cc">
+          <h3>影视投稿</h3>
+          <p>欢迎推荐值得一看的影片、剧集与纪录片，附上简短理由与年份信息，编辑团队会在核对后收录。</p>
+        </div>
+        <div class="cc">
+          <h3>合作沟通</h3>
+          <p>版权合作、内容共建与品牌展示相关事宜，可通过邮件说明需求，我们会安排专人回复。</p>
+        </div>
+        <div class="cc">
+          <h3>站点维护</h3>
+          <p>服务时间为每日 9:00 至 22:00，线路维护通常安排在凌晨低峰时段，期间可能出现短暂不稳定。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="footer-logo">爱你<span>dd</span>影视站</div>
+        <p>爱你dd影视站是一个面向影迷的影视资源整理与在线观看平台，提供免费高清在线影视大全入口，适配手机版与电脑端。我们坚持清晰的分类与顺畅的播放体验，让每一次打开都有收获。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#library">影视片库</a></li>
+          <li><a href="#feature">站内特色</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#library">爱你dd影视站手机版</a></li>
+          <li><a href="#library">免费高清在线影视</a></li>
+          <li><a href="#library">热门电影在线观看</a></li>
+          <li><a href="#library">高清剧集推荐</a></li>
+          <li><a href="#library">动漫综艺片库</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 爱你dd影视站 · 内容仅作信息整理与索引展示，鼓励支持正版渠道</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 数据
+  var DATA = [
+    {t:"星海回响",cat:"电影",score:"8.9",tags:["科幻","冒险"],desc:"深海科考队在未知海沟中发现古老信标，一段跨越三十年的文明对话就此展开。",img:"https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站电影星海回响剧照，深海科考队探索神秘海沟"},
+    {t:"长街三十日",cat:"剧集",score:"9.1",tags:["都市","群像"],desc:"一条老街在三十天内迎来旧城改造，八户人家的日常与秘密被慢慢翻开。",img:"https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站剧集长街三十日，老街群像海报"},
+    {t:"夜航灯塔",cat:"电影",score:"8.4",tags:["悬疑","犯罪"],desc:"灯塔看守人记录下的异常潮汐，成为警方破解失踪案的关键线索。",img:"https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站电影夜航灯塔，灯塔与海面夜景"},
+    {t:"山海之间",cat:"纪录片",score:"9.4",tags:["自然","人文"],desc:"摄制组历时两年记录山岳与海岸线上十二位普通人的生活选择。",img:"https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站纪录片山海之间，海岸航拍画面"},
+    {t:"周末松弛计划",cat:"综艺",score:"8.2",tags:["旅行","治愈"],desc:"六位嘉宾用两天时间体验不同城市的小众生活方式，慢下来的一周。",img:"https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站综艺周末松弛计划，城市旅行节目画面"},
+    {t:"纸月少年",cat:"动漫",score:"8.7",tags:["成长","奇幻"],desc:"少年在月圆之夜折出的纸鹤会变成翅膀，一段关于勇气的冒险故事。",img:"https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站动漫纸月少年，月夜与纸鹤画面"},
+    {t:"城市回声",cat:"剧集",score:"8.6",tags:["职场","现实"],desc:"三名记者追踪一桩陈年新闻，重建城市记忆的同时重新认识彼此。",img:"https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站剧集城市回声，演出现场人群画面"},
+    {t:"逆风疾行",cat:"电影",score:"8.5",tags:["热血","运动"],desc:"一支业余赛车队在地区联赛中突破资源限制，完成赛季的最后一圈。",img:"https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站电影逆风疾行，赛道疾驰镜头"},
+    {t:"厨房交响曲",cat:"综艺",score:"8.3",tags:["美食","竞技"],desc:"十位厨艺爱好者在限定食材中比拼创意，评委席上的评价真实直接。",img:"https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站综艺厨房交响曲，烹饪比赛现场"},
+    {t:"云上剧场",cat:"动漫",score:"8.8",tags:["音樂","治愈"],desc:"少女与来自云端剧团的乐手相遇，用一场场演出化解小镇的隔阂。",img:"https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站动漫云上剧场，剧场灯光与舞台"},
+    {t:"冰川纪行",cat:"纪录片",score:"9.2",tags:["地理","科考"],desc:"跟随科考队穿越冰川裂谷，记录极端环境下的样本采集与地貌变迁。",img:"https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站纪录片冰川纪行，冰川峡谷景观"},
+    {t:"午夜电台",cat:"电影",score:"8.1",tags:["爱情","文艺"],desc:"深夜电台主持人接到一通点歌电话，两个人的生活由此交叠。",img:"https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站电影午夜电台，夜景与收音机"},
+    {t:"北纬坐标",cat:"剧集",score:"8.9",tags:["科幻","悬疑"],desc:"地图绘制员发现坐标异常，追查过程牵出被抹去的城市历史。",img:"https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站剧集北纬坐标，海面与坐标地图"},
+    {t:"少年合唱团",cat:"动漫",score:"8.6",tags:["校园","音乐"],desc:"转学生加入即将解散的合唱团，用一张唱片寻找走散的成员。",img:"https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站动漫少年合唱团，舞台合唱场景"},
+    {t:"老街烟火",cat:"纪录片",score:"9.0",tags:["美食","市井"],desc:"镜头对准早餐铺与夜市摊，记录城市清晨与深夜的两种温度。",img:"https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站纪录片老街烟火，夜市摊与街景"},
+    {t:"天台直播间",cat:"综艺",score:"8.0",tags:["音乐","互动"],desc:"每周一个天台主题，素人歌手与乐队带来即兴表演与幕后访谈。",img:"https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=600&q=70",alt:"爱你dd影视站综艺天台直播间，天台演出画面"}
+  ];
+
+  var grid = document.getElementById('cardGrid');
+  var hint = document.getElementById('hint');
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentCat = 'all';
+  var kw = '';
+
+  var toastTimer = null;
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  function buildCard(item, i){
+    var el = document.createElement('article');
+    el.className = 'card';
+    el.dataset.cat = item.cat;
+    el.dataset.kw = (item.t + item.cat + item.tags.join('') + item.desc).toLowerCase();
+    el.innerHTML =
+      '<div class="card-media">' +
+        '<img src="' + item.img + '" alt="' + item.alt + '" loading="lazy" decoding="async">' +
+        '<span class="badge">' + item.cat + '</span>' +
+        '<span class="rate">★ ' + item.score + '</span>' +
+      '</div>' +
+      '<div class="card-body">' +
+        '<h3>' + item.t + '</h3>' +
+        '<p>' + item.desc + '</p>' +
+        '<div class="card-tags">' + item.tags.map(function(t){return '<span>'+t+'</span>';}).join('') + '</div>' +
+        '<div class="card-actions">' +
+          '<button class="act like" data-n="' + (120 + i * 37) + '" aria-pressed="false">♥ <b>' + (120 + i * 37) + '</b></button>' +
+          '<button class="act save" aria-pressed="false">☆ 收藏</button>' +
+          '<button class="act copy">分享</button>' +
+        '</div>' +
+      '</div>';
+    return el;
+  }
+
+  DATA.forEach(function(item, i){ grid.appendChild(buildCard(item, i)); });
+
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+
+  // 统计
+  document.getElementById('countTotal').textContent = DATA.length;
+  document.getElementById('statMovie').textContent = DATA.filter(function(d){return d.cat==='电影';}).length * 68;
+  document.getElementById('statSeries').textContent = DATA.filter(function(d){return d.cat==='剧集';}).length * 54;
+  document.getElementById('statVariety').textContent = DATA.filter(function(d){return d.cat==='综艺'||d.cat==='动漫';}).length * 41;
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(c){
+      var okCat = (currentCat === 'all') || (c.dataset.cat === currentCat);
+      var okKw = !kw || c.dataset.kw.indexOf(kw) !== -1;
+      if(okCat && okKw){ c.classList.remove('hidden'); shown++; }
+      else{ c.classList.add('hidden'); }
+    });
+    var catName = currentCat === 'all' ? '全部' : currentCat;
+    if(shown === 0){
+      hint.textContent = '没有找到与“' + (kw || catName) + '”匹配的影视资源，试试其他关键词或切换分类。';
+    }else{
+      hint.textContent = '当前筛选：' + catName + (kw ? ' · 关键词“' + kw + '”' : '') + '，共 ' + shown + ' 部影视资源。';
+    }
+  }
+
+  // 分类筛选
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  // 搜索过滤
+  searchInput.addEventListener('input', function(){
+    kw = this.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  // 卡片交互
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var card = btn.closest('.card');
+    var title = card.querySelector('h3').textContent;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(btn.dataset.n, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n;
+      showToast(liked ? '已为《' + title + '》点赞' : '已取消《' + title + '》的点赞');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '《' + title + '》已加入收藏' : '已取消收藏《' + title + '》');
+    }
+
+    if(btn.classList.contains('copy')){
+      var link = location.href.split('#')[0] + '#library';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制，可分享《' + title + '》');
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        showToast('浏览器暂不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // 导航高亮
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav a'));
+  function setActive(id){
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting) setActive(en.target.id);
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "爱你dd影视站",
+      "url": "https://www.ainidd-yingshi.example/",
+      "inLanguage": "zh-CN",
+      "description": "爱你dd影视站提供免费高清在线影视大全，涵盖热门电影、电视剧、综艺与动漫，支持手机版与电脑端多线路播放。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ainidd-yingshi.example/#library?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "爱你dd影视站",
+      "url": "https://www.ainidd-yingshi.example/",
+      "description": "爱你dd影视站是一个面向影迷的影视资源整理与在线观看平台，坚持清晰分类与顺畅播放体验。",
+      "foundingDate": "2026-12-03",
+      "areaServed": "CN"
+    }
+  ]
+}
+</script>
+</body>
+</html>
